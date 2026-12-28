@@ -1,8 +1,6 @@
 # La Bible du Modding C64
 ### Micro-contrôleurs, logique programmable et silicium de 1982
 
-*Le bourdonnement du 6581 remplace la Cold Wave de Bristol. Recréer une Action Replay, une Nordic Power ou une Power Cartridge, c'est un défi de timing, de décodage d'adresses et de niveaux logiques.*
-
 **Édition étendue, décembre 2026.** Les schémas et le code sont des points de départ non testés sur banc par l'auteur de cette édition : vérifie chaque signal avant de brancher une machine à laquelle tu tiens.
 
 ## Sommaire
